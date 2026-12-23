@@ -1,0 +1,241 @@
+/* Power Atlas supplies the base layout. Water-specific colors, charges and unit labels follow. */
+:root{--blue:#00796d}
+
+nav .active,nav>*:hover{border-color:#65d6c6}
+#export{border-color:#547984}
+#export:hover{background:#13495a}
+.map{background-color:#e9f6f6}
+#geo .lbl{stroke:#e9f6f6;fill:#234959}
+#land path:focus-visible{fill:#174653;opacity:1}
+#selection{background:#e9f6f5;color:#244b55}
+#tip{background:#113441;max-width:min(280px,90%)}
+.type-key span:nth-child(2) b,.identity .Cooperative{background:#fff0d5;color:#874707}
+.type-key span:nth-child(3) b,.identity .Municipal{background:#e3eaff;color:#334aab}
+.type-key span:nth-child(4) b,.identity .Concession{background:#f0e6ff;color:#604399}
+.type-key span:nth-child(5) b,.identity .Private{background:#d9effb;color:#085072}
+.type-key span:nth-child(6) b,.identity .Association{background:#f2e9de;color:#794012}
+.type-key span:nth-child(7) b,.identity .Public{color:#194584;background:#e5ecf9}
+#units{font-size:13px;color:var(--muted)}
+#table .price,#table.all .price{font:500 12px var(--mono);white-space:nowrap}
+#table :is(th,td):first-child,#table.all :is(th,td):first-child{width:34%}
+#table :is(th,td):nth-child(2),#table.all :is(th,td):nth-child(2){width:18%}
+#table :is(th,td):nth-child(3),#table.all :is(th,td):nth-child(3){width:18%;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:table-cell}
+#table :is(th,td):nth-child(n+4),#table.all :is(th,td):nth-child(n+4){width:15%;display:table-cell}
+#table.all td{height:36px}
+#table .identity a{white-space:normal;line-height:1.22;overflow-wrap:anywhere;overflow:visible;text-overflow:clip}
+#table .identity{white-space:normal;overflow:visible}
+#table .mobile-place{display:block;margin-top:2px;white-space:normal;overflow-wrap:anywhere;font:400 12px/1.25 Barlow,sans-serif;color:var(--muted)}
+#table tbody td.locality{white-space:normal;overflow-wrap:anywhere}
+.townlinks{max-height:none;overflow:visible}
+#profile :is(.prices,.lwua-history) table{table-layout:auto}
+#profile .connections table :is(td,th):nth-child(2){text-align:left}
+#profile .connections table :is(td,th):first-child{width:32%;white-space:nowrap}
+#profile .connections td{overflow-wrap:normal}
+#profile .connections a{font-size:inherit;white-space:normal;overflow-wrap:anywhere}
+.barangays summary{cursor:pointer;font-weight:600}
+.barangays ul{list-style:none;margin:8px 0;padding:0}
+.barangays li{padding:4px 0;border-top:1px solid #dce5ee;break-inside:avoid}
+.barangays li.hit{color:#075854;background:#d9f5f0;font-weight:650}
+@media(min-width:1150px){.barangays ul{columns:2;column-gap:18px}}
+.branch-site{display:flex;align-items:center;justify-content:space-between;column-gap:8px}
+.branch-site small{font-size:12px;text-align:right}
+#profile .prices h3{font-size:15px;margin:20px 0 0}
+#profile :is(.prices,.lwua-history) table :is(th,td){width:auto;white-space:normal}
+.methods{max-width:850px;margin:auto}
+.methods h3{margin-top:20px}
+.block,.profile-head h1{overflow-wrap:anywhere}
+#profile summary{cursor:pointer;font-weight:600}
+#profile .story dd a{white-space:normal}
+@media(max-width:1150px){
+ #table th button{font-size:11px}
+ #table .price{font-size:11px}
+ #table .identity a{font-size:13px}
+}
+@media(max-width:940px){
+ #table :is(th,td):nth-child(2),#table.all :is(th,td):nth-child(2){display:none}
+ #table :is(th,td):first-child,#table.all :is(th,td):first-child{width:40%}
+ #table :is(th,td):nth-child(3),#table.all :is(th,td):nth-child(3){width:24%}
+ #table :is(th,td):nth-child(n+4),#table.all :is(th,td):nth-child(n+4){width:18%}
+}
+@media(max-width:560px){
+ #table :is(th,td):nth-child(3),#table.all :is(th,td):nth-child(3){display:none}
+ #table :is(th,td):first-child,#table.all :is(th,td):first-child{width:48%}
+ #table :is(th,td):nth-child(n+4),#table.all :is(th,td):nth-child(n+4){width:26%}
+ #table .identity a{font-size:12px}
+ #table .identity{flex-wrap:wrap}
+ #table th button b{display:none}
+ #table .price,#table.all .price{font-size:11px;letter-spacing:-.25px}
+ #table td:last-child{padding-right:4px}
+ .controls .segments button{padding-block:7px}
+ .maptitle{max-width:70%}
+ #units{font-size:12px;padding:0 3px}
+}
+
+#table tbody td:nth-child(3){font:400 13px Barlow,sans-serif}
+
+.network{border-top:1px solid var(--rule)}
+.systems>summary{color:var(--blue);padding:8px 0}
+.systems[open]>summary{margin-bottom:6px}
+#profile .network summary{padding:10px 0;font-size:15px;color:var(--blue)}
+#profile .network[open]{padding-bottom:10px}
+.local-network{font-size:14px;line-height:1.48;padding-block:5px}
+.local-network strong{display:block}
+.developments{list-style:none;margin:5px 0 3px;padding:0}
+.developments li{padding:4px 0}
+.developments small{display:block;color:#4b6378;font-size:13px}
+.developments .hit{background:#fff3c2}
+.local-network a,.performance .source a{font-size:13px}
+.geography .townlinks button{font-size:15px;font-weight:600}
+#profile .village-accounts table{table-layout:auto;width:100%}
+#profile .village-accounts .network{border-top:0}
+#profile .village-accounts summary{font-size:14px;padding:2px 0 9px;color:var(--ink)}
+#profile .village-accounts th,#profile .village-accounts td{height:auto;font-size:14px;white-space:normal;padding:6px 4px}
+#profile .village-accounts th:last-child,#profile .village-accounts td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+#profile .village-accounts tr.hit td{background:#d9f5f0;font-weight:bold}
+#profile .village-accounts button{padding-bottom:4px;border:0}
+#profile .geography .source{font-size:13px}
+#profile .village-accounts+.village-accounts{border-top:1px solid var(--rule)}
+.performance details:first-of-type{margin-top:15px}
+.partner-list{columns:2;column-gap:24px;margin-top:16px}
+#profile .district-comparison th small{display:block;margin:4px 0 0;font-size:12px;font-weight:400;color:var(--muted)}
+#profile .district-comparison tbody th{width:52%;overflow-wrap:anywhere}
+#profile .district-comparison th a:hover{text-decoration:underline}
+@media(max-width:500px){#profile .district-comparison tbody th{width:42%}#profile .district-comparison :is(th,td){padding-inline:3px}#profile .district-comparison th small{font-size:11px}}
+.partner-list div{font-size:14px;padding:6px 0;line-height:1.45;break-inside:avoid}
+#profile :is(.prices,.lwua-history) td{white-space:nowrap}
+#profile :is(.prices,.lwua-history) details{border-top:1px solid var(--rule);margin-top:12px}
+#profile :is(.prices,.lwua-history) summary{padding:12px 0 4px;color:var(--blue);font-size:14px}
+#profile aside .block{margin-bottom:18px}
+#profile .block a{color:var(--blue)}
+#profile .block a:hover{text-decoration:underline}
+@media(max-width:680px){.geography{order:-1}.partner-list{columns:1}}
+@media(max-width:370px){#profile :is(.prices,.lwua-history) table :is(th,td){font-size:11px}}
+@media(max-width:540px){
+ #profile .story dl{grid-template-columns:minmax(0,1fr)}
+ #profile .story dt{padding:10px 0 3px;font-size:14px}
+ #profile .story dd{border-top:0;padding:0 0 10px;line-height:1.45;font-size:14px}
+ #profile .story dd a[target]{font-size:13px}
+ #profile :is(.prices,.lwua-history) details+details{margin-top:6px}
+ #profile :is(.prices,.lwua-history) summary{padding:9px 0 4px}
+}
+
+#profile.source-sheet{max-width:1120px;padding-bottom:36px}
+.source-sheet h1{font-size:clamp(25px,2.4vw,34px);margin:6px 0 22px;max-width:42ch;overflow-wrap:anywhere}
+.source-sheet :is(.back,dt,dd,h3,li){overflow-wrap:anywhere}
+.source-sheet .source-area{margin:14px 0 0}
+.source-sheet .source-area+.source-area{border-top:1px solid var(--rule);padding-top:15px}
+#profile .source-area :is(h3,p){margin:0 0 5px}
+.source-sheet .source-area ul{columns:2;padding-left:18px;margin:12px 0 0}
+.source-sheet .source-area li{font-size:15px;line-height:1.55;break-inside:avoid}
+.source-sheet .origin{color:var(--muted);line-height:1.65;font-size:14px}
+.source-sheet .origin a{color:var(--blue)}
+@media(max-width:620px){.source-sheet .source-area ul{columns:1}}
+
+#profile .annual-history p.source{font-size:13px;margin:12px 0 0}
+#profile .service-detail summary{cursor:pointer;color:var(--blue);font-size:14px;padding:10px 0}
+#profile .service-detail table{width:100%;table-layout:fixed;margin:6px 0 12px}
+#profile :is(.prices,.lwua-history) table caption{font-size:15px;font-weight:650;text-align:left;padding:10px 0 6px}
+#profile .service-detail table caption{font-size:14px;font-weight:650;text-align:left;padding:3px 0 6px}
+#profile .service-detail table :is(th,td){width:auto;text-align:right;overflow-wrap:anywhere;line-height:1.35}
+#profile .service-detail table tr>th:first-child{width:18%;text-align:left}
+@media (max-width:600px){#profile .service-detail table :is(th,td){font-size:12px;padding:7px 3px}}
+#profile .water-register table :is(th,td){overflow-wrap:anywhere;line-height:1.4}
+#profile .water-register table :is(td,th):last-child{text-align:right}
+#profile .water-register th small{display:block;color:var(--muted);font-size:.92em;margin-top:2px}
+#find-provider{scroll-margin-top:60px}
+@media(max-width:640px){
+ #profile .water-register table :is(th,td),#profile .water-register table :is(th,td) a{font-size:12px}
+}
+#profile .water-register table th small{text-align:left}
+.connection-chart text{font:500 14px Barlow,sans-serif;fill:var(--muted)}
+@media(max-width:760px){
+ .connection-chart text{font-size:16px}
+}
+
+/* District factbooks use the same profile grid as Power Atlas. */
+#profile .district-history .topic{padding-block:12px;border-top:1px solid var(--rule)}
+#profile .district-history .topic:first-of-type{margin-top:12px}
+#profile .district-history .topic:last-child{padding-bottom:0}
+#profile .district-history h3{font-size:16px;line-height:1.25;color:var(--ink)}
+#profile .district-history p{margin:4px 0 0;line-height:1.47;color:#344966;font-size:15px}
+#profile .district-history a,#profile .factbook .source{font-size:13px}
+#profile .factbook aside .story dl{grid-template-columns:minmax(0,1fr) minmax(0,2.25fr)}
+#profile .factbook aside .story dl>:is(dt,dd){font-size:14px}
+#profile .factbook .trend svg.connection-chart{display:block;margin:14px auto 0;max-width:100%;width:560px;height:auto;fill:none;stroke:none;overflow:visible}
+#profile .factbook .trend table :is(th,td){padding-inline:3px;font-size:12px;font-variant-numeric:tabular-nums}
+#profile .district-accounts table td{font-variant-numeric:tabular-nums;font-size:14px}
+#profile .district-accounts tr.assets:not(:first-child)>*{border-top:2px solid #b9ccd2}
+@container(max-width:410px){
+ #profile .district-accounts table :is(th,td){font-size:12px;padding-inline:2px}
+ #profile .factbook .trend table :is(th,td){font-size:11px;padding-inline:1px}
+}
+#profile .district-accounts table tbody td{white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
+@container(max-width:390px){
+ #profile .district-accounts :is(table,thead,tbody){display:block;width:100%}
+ #profile .district-accounts table tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #profile .district-accounts table tr>:is(th,td){font-size:13px;line-height:1.35;height:auto;min-width:0;padding:5px 2px}
+ #profile .district-accounts thead th:first-child{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #profile .district-accounts thead th:not(:first-child),#profile .district-accounts table tbody td{text-align:right}
+ #profile .district-accounts table tbody tr>th{grid-column:1/-1;text-align:left;font-weight:600;border-bottom:none;padding:8px 2px 0}
+ #profile .district-accounts table tbody tr>td{padding-top:2px}
+ #profile .district-accounts tr.assets:not(:first-child)>td{border-top:0}
+}
+@media(max-width:840px){
+ #profile .factbook{gap:0}
+ #profile .factbook>div,#profile .factbook>aside{display:contents}
+ #profile .factbook .geography{order:0}
+ #profile .factbook .district-history{order:-2}
+ #profile .factbook>aside .story{order:-1}
+ #profile .factbook>div>details:last-child{order:2}
+}
+@media(max-width:540px){
+ #profile .factbook aside .story dl{grid-template-columns:1fr}
+}
+
+#profile .active-series small,.local-network>small{display:block;color:#51657a;font-size:12px;white-space:normal;line-height:1.25;margin-top:2px}
+#profile .factbook .trend .active-series :is(td,th){font-size:13px;vertical-align:top}
+#profile .factbook .active-series a{font-size:12px}
+#profile .factbook .trend h3{font-size:14px;margin:16px 0 3px}
+#profile .factbook .trend p{line-height:1.43}
+#profile .factbook .trend p strong{font-weight:650;color:var(--ink)}
+#profile .factbook .trend h3+.connection-chart{margin-top:6px}
+@container(max-width:325px){
+ #profile .factbook .trend .active-series :is(td,th,small,a){font-size:11px}
+}
+
+#profile .introduction h2{font-size:clamp(20px,2.2vw,27px);line-height:1.15;letter-spacing:-.02em;overflow-wrap:anywhere}
+#profile .introduction .lead{margin-top:10px;font-size:17px;line-height:1.47;color:var(--ink)}
+#profile .introduction .references{line-height:1.45;margin-top:9px;font-size:13px}
+#profile .introduction .topic h3{margin-bottom:3px}
+#profile .factbook .introduction .references a{font-size:13px}
+@media(max-width:760px){
+ #profile .introduction .lead{font-size:16px}
+ #profile .factbook .introduction{order:-4}
+ #profile .factbook .geography{order:-3}
+}
+
+.identity .agreement{flex:none;font:600 11px/1.35 Barlow;padding:1px 4px;border-radius:3px}
+.type-key span:nth-child(8) b,.identity .venture{background:#f9e6ef;color:#88305b}
+.agreements summary{cursor:pointer;color:#125780;font-weight:600;padding-top:10px}
+#more-books{padding:8px 14px;font-size:14px;line-height:1.6;background:#eff6fa;overflow-wrap:anywhere}
+
+/* District history uses the same table and disclosure rules as published rates. */
+#profile .factbook .lwua-history h3{font-size:16px;line-height:1.25;margin:20px 0 0;color:var(--ink)}
+#profile .lwua-history dl{grid-template-columns:minmax(0,1fr) minmax(0,2.25fr);margin-top:10px}
+#profile .lwua-history dl :is(dt,dd){font-size:14px;overflow-wrap:anywhere}
+#profile .lwua-history p{margin:8px 0 0}
+#profile .lwua-history p a{font-size:13px}
+#profile .lwua-history summary{line-height:1.4;cursor:pointer}
+#profile .lwua-history details[open]{padding-bottom:6px}
+#profile .lwua-history details details{margin-top:6px}
+#profile .lwua-history button.source{color:var(--blue);padding:6px 0;text-align:left;line-height:1.4}
+#profile .lwua-history button.source:hover{text-decoration:underline}
+#profile .lwua-history .lwua-operations table :is(th,td){vertical-align:top;font-variant-numeric:tabular-nums}
+#profile .lwua-history .lwua-operations table :is(a,small){font-size:inherit}
+#profile .lwua-history .lwua-operations table small{color:var(--muted);font-weight:400}
+@media(max-width:540px){
+ #profile .lwua-history dl{grid-template-columns:minmax(0,1fr)}
+ #profile .lwua-history dt{padding:9px 0 2px}
+ #profile .lwua-history dd{border:0;padding:0 0 9px}
+ #profile .lwua-history .lwua-operations table :is(th,td){font-size:11px;padding-inline:2px}
+}

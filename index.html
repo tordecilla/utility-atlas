@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Electricity and Water Utilities in the Philippines | Utility Atlas PH</title>
+  <script>
+    // Power Atlas originally owned the root. Keep its shared links working.
+    function openExistingBookmark() {
+      if (/^#(?:utility|place|area|region|explore)(?:\/|$)/.test(location.hash)) {
+        location.replace('./electricity/' + location.search + location.hash)
+      }
+    }
+    openExistingBookmark()
+    addEventListener('hashchange', openExistingBookmark)
+  </script>
+  <style>
+    @font-face{font-family:Barlow;src:url(electricity/fonts/barlow-regular.ttf);font-display:swap}
+    @font-face{font-family:Barlow;src:url(electricity/fonts/barlow-semibold.ttf);font-weight:600 800;font-display:swap}
+    *{box-sizing:border-box}
+    body{margin:0;background:#f4f7fa;color:#102642;font:18px/1.5 Barlow,sans-serif}
+    .wrap{width:min(1050px,90%);margin:auto}
+    header{background:#102642;color:white}
+    header .wrap{width:min(1460px,93%);display:flex;align-items:center;height:68px;gap:64px}
+    .brand{display:flex;align-items:center;color:white;gap:10px;font:600 23px/1.2 Barlow,sans-serif;letter-spacing:-.6px;white-space:nowrap;text-decoration:none}
+    .brand span span{color:#81dcd9}
+    @media(max-width:680px){.brand{font-size:20px}}
+    @media(max-width:370px){.brand{font-size:17px;gap:6px}}
+    header nav{display:flex;align-items:center;height:100%;gap:30px}
+    header nav a{display:flex;align-items:center;height:100%;padding-top:3px;border-bottom:3px solid transparent;color:#c0cce1;font-size:15px;font-weight:600;text-decoration:none}
+    header nav a:hover,header nav [aria-current]{color:white;border-color:#729cff}
+    header a:focus-visible{outline:3px solid #efa821;outline-offset:2px}
+    @media(min-width:681px) and (max-width:1160px){header .wrap{width:95%}}
+    @media(max-width:1100px){header .wrap{gap:26px}}
+    @media(max-width:680px){header .wrap{height:auto;flex-wrap:wrap;gap:0;padding-top:10px}header nav{width:100%;height:41px;gap:24px}header nav a{font-size:14px}}
+    main{padding:clamp(40px,8vh,95px) 0}
+    h1,h2,p{margin:0}
+    h1{font-size:clamp(35px,5vw,56px);line-height:1.08;letter-spacing:-.035em}
+    p{color:#4c6076}
+    main>p{margin-top:13px;font-size:clamp(17px,2vw,20px)}
+    main nav{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+    main a{--accent:#2153d5;--sky:#e5eeff;--hill:#c7dafd;display:flex;flex-direction:column;color:inherit;text-decoration:none;background:white;border:1px solid #d8e2eb;border-radius:16px;overflow:hidden;box-shadow:0 5px 15px #163b5f06;transition:box-shadow .18s,border-color .18s}
+    main a.water{--accent:#007670;--sky:#def4f1;--hill:#b1e6dc}
+    main a:hover,main a:focus-visible{border-color:var(--accent);box-shadow:0 10px 30px #12385a12}
+    main a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .drawing{width:100%;height:auto;background:var(--sky);color:var(--accent)}
+    .copy{display:flex;flex:1;flex-direction:column;padding:clamp(22px,3vw,34px)}
+    h2{font-size:34px;letter-spacing:-.8px;line-height:1.15}
+    .copy p{margin:12px 0 26px;max-width:40ch}
+    .go{margin-top:auto;font-weight:600;color:var(--accent);display:flex;justify-content:space-between;align-items:center}
+    .go span{font-size:26px;line-height:1}
+    article{margin-top:clamp(36px,6vw,64px);padding-top:clamp(28px,4vw,44px);border-top:1px solid #d8e2eb}
+    article p{max-width:78ch;margin-top:14px;line-height:1.6;color:#364e66}
+    article h3{margin:30px 0 0;font-size:24px;line-height:1.2;letter-spacing:-.4px}
+    article h3+p{margin-top:8px}
+    @media(max-width:700px){
+
+      main nav{grid-template-columns:1fr;gap:18px;margin-top:24px}
+      main{padding:30px 0}
+      h2{font-size:28px}
+      .copy p{font-size:16px;margin:8px 0 16px}
+      .drawing{max-height:120px}
+      article p{font-size:17px}
+    }
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+  <a class="brand" href="./">
+    <svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+      <path d="M2 8 12 4l12 4 10-4v24l-10 4-12-4-10 4z" fill="#75a4ff"/>
+      <path d="M12 4v24l12 4V8z" fill="#fff"/>
+      <path d="M24 8v24l10-4V4z" fill="#58d8c7"/>
+    </svg>
+    <span>Utility Atlas <span>PH</span></span>
+  </a>
+  <nav aria-label="Utility dashboards">
+    <a aria-current="page" href="./">Home</a>
+    <a href="./electricity/">Electricity</a>
+    <a href="./water/">Water</a>
+  </nav>
+  </div></header>
+  <main class="wrap">
+    <h1>Local utilities in the Philippines</h1>
+    <p>Choose an atlas to explore service areas, compare rates and read utility factbooks.</p>
+    <nav aria-label="Utility dashboards">
+      <a href="./electricity/">
+        <svg class="drawing" viewBox="0 0 500 166" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
+          <circle cx="318" cy="70" r="41" fill="#fff"/>
+          <path d="M0 106 66 85 149 120 247 74 334 117 438 88 500 103V166H0Z" fill="var(--hill)"/>
+          <path d="M0 127Q85 99 201 137T500 117V166H0Z" fill="currentColor" opacity=".18"/>
+          <g stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M-5 43Q70 79 155 46Q278 118 391 84Q461 108 510 79M-5 64Q65 102 142 69Q292 140 382 99Q450 130 510 100M223 46Q284 103 421 84M236 69Q341 134 430 99" stroke-width="1.6"/>
+            <g stroke-width="3">
+              <path d="M155 148 189 18 223 148M155 46H223L189 29 155 46ZM142 69H236L189 51 142 69ZM161 126 201 69M217 126 177 69M166 106H212M174 80 196 46M204 80 182 46M155 46V53M223 46V53M142 69V76M236 69V76"/>
+              <path d="M386 148 406 68 426 148M391 84H421L406 75ZM382 99H430L406 87ZM390 135 414 99M422 135 398 99" stroke-width="2"/>
+            </g>
+          </g>
+          <path d="M0 155Q150 134 277 149T500 139V166H0Z" fill="currentColor"/>
+        </svg>
+        <div class="copy">
+          <h2>Electricity</h2>
+          <p>Find distribution utilities and compare monthly residential, commercial and industrial rates.</p>
+          <div class="go">Open Power Atlas <span aria-hidden="true">→</span></div>
+        </div>
+      </a>
+      <a class="water" href="./water/">
+        <svg class="drawing" viewBox="0 0 500 166" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
+          <circle cx="169" cy="67" r="40" fill="#fff"/>
+          <path d="M0 96 69 66 169 107 265 80 369 110 467 68 500 74V166H0Z" fill="var(--hill)"/>
+          <path d="M0 116Q105 84 205 125T500 102V166H0Z" fill="currentColor" opacity=".18"/>
+          <g stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M266 137 273 71H330L337 137M270 110H334M269 110 330 71M334 110 273 71M267 135 334 110M336 135 269 110M301 71V132"/>
+            <path d="M256 38V62Q263 85 301 85T346 62V38Z" fill="var(--sky)"/>
+            <path d="M256 53Q277 47 301 54T346 53V62Q339 85 301 85T256 62Z" fill="currentColor"/>
+            <path d="M249 38 301 16 353 38Z" fill="currentColor"/>
+            <path d="M301 17V10M249 65H353M90 130V101L116 84 142 101V130M82 106 116 84 150 106M110 130V113H122V130"/>
+          </g>
+          <path d="M0 132Q60 120 125 132T250 132T375 132T500 132V166H0Z" fill="currentColor"/>
+          <path d="M0 144Q60 132 125 144T250 144T375 144T500 144M0 156Q60 144 125 156T250 156T375 156T500 156" stroke="var(--sky)" opacity=".7" stroke-width="2"/>
+        </svg>
+        <div class="copy">
+          <h2>Water</h2>
+          <p>Find local water providers and compare basic monthly charges for homes and businesses.</p>
+          <div class="go">Open Water Atlas <span aria-hidden="true">→</span></div>
+        </div>
+      </a>
+    </nav>
+    <article aria-labelledby="about">
+      <h2 id="about">About Utility Atlas PH</h2>
+      <p>Finding out who supplies electricity or water to a particular town in the Philippines sounds like a straightforward question. As it turns out, the answer can be buried in a congressional franchise, a government audit report, a spreadsheet maintained by a regulator or even a power interruption advisory posted by a local electric cooperative.</p>
+      <p>Utility Atlas PH brings together information on 157 electricity distributors and 6,550 water providers and local systems across the Philippines, putting their service areas, rates, ownership and operating histories on the map.</p>
+
+      <h3>Electricity</h3>
+      <p>We compiled monthly electricity rates and distribution plans from the Department of Energy, along with records from the Energy Regulatory Commission, National Power Corporation and Commission on Audit.</p>
+      <p>We also reviewed congressional franchises, annual reports, power supply plans, electrification reports and local utility advisories to identify the communities each distributor serves.</p>
+      <p>For private utilities, we examined corporate disclosures, financial statements and Philippine Stock Exchange filings to identify their owners and the other utilities they have investments in.</p>
+
+      <h3>Water</h3>
+      <p>We drew on the National Water Resources Board’s <em>Listahang Tubig</em> and records from the Local Water Utilities Administration to identify water districts, private operators, cooperatives, community associations and local government water systems.</p>
+      <p>We reviewed thousands of Commission on Audit reports, government records of public-private partnerships, concession agreements, local ordinances and published water rates. We also tracked changes in management and ownership, including water districts that have turned over operations to private companies.</p>
+
+      <h3>Bringing the records together</h3>
+      <p>We matched these records with geographic data from the Philippine Statistics Authority and checked them against local government publications and the utilities’ own reports.</p>
+      <p>Each utility has a factbook covering its service area, customers, rates, ownership and operating history, where information is available. Links to the original sources are included throughout.</p>
+    </article>
+  </main>
+</body>
+</html>
